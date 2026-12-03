@@ -1,0 +1,31 @@
+{
+  "files.exclude": {
+    "node_modules": true
+  },
+  "search.exclude": {
+    "node_modules": true,
+    "models/**": true,
+    "runtime/**": true
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.tabSize": 2,
+  "editor.rulers": [110],
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "prettier.semi": false,
+  "prettier.singleQuote": true,
+  "prettier.printWidth": 110,
+  "cSpell.words": [
+    "cordis",
+    "dsh",
+    "recmem",
+    "onnxruntime",
+    "bge",
+    "schemastery",
+    "perrecord",
+    "supersede",
+    "unconsolidated"
+  ]
+}

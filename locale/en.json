@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "RecMem memory",
+    "description": "Session-scoped long-term memory. Turn on per session with /memory on; pin facts with /remember. Memories are shared per project directory and consolidated only when a topic recurs.",
+    "detail": "docs/DETAIL.md"
+  }
+}

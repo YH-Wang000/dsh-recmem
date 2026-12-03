@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "RecMem 长时记忆",
+    "description": "会话级长时记忆。用 /memory on 在单个会话开启，用 /remember 手动钉住关键事实；记忆按项目目录共享，只有话题反复出现时才会被巩固。",
+    "detail": "docs/DETAIL.md"
+  }
+}

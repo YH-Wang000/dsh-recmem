@@ -1,0 +1,45 @@
+{
+  "name": "dsh-recmem",
+  "title": "RecMem 记忆",
+  "description": {
+    "en": "Session-scoped long-term memory for DSH: recurrence-gated consolidation over the session log, per-project pools shared across sessions, a per-session switch stored in the log, and an offline embedding model downloaded on demand. Ships no binaries; degrades to lexical matching when the model is absent.",
+    "zh": "给 DSH 的会话级长时记忆：从会话日志派生、按复发门控巩固，按项目共享记忆池、按会话独立开关（状态存在日志里，重开与 fork 都正确），embedding 模型按需下载且不随仓库分发；模型缺失时自动退化为字面匹配。"
+  },
+  "icon": "https://cdn.jsdelivr.net/npm/dsh-recmem@0.1.0/icon.svg",
+  "author": "YH-Wang000",
+  "homepage": "https://github.com/YH-Wang000/dsh-recmem",
+  "repository": {
+    "url": "https://github.com/YH-Wang000/dsh-recmem"
+  },
+  "metadata": {
+    "category": "memory",
+    "keywords": [
+      "dsh",
+      "dsh-plugin",
+      "deepseek-harness",
+      "memory",
+      "long-term-memory",
+      "recmem",
+      "local-embedding",
+      "onnx"
+    ],
+    "labels": ["network", "fs-write", "fs-read", "llm"],
+    "sortKeys": {
+      "downloads": 0,
+      "stars": 0,
+      "added": 0
+    }
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "publishTimestamp": 0,
+      "source": {
+        "type": "npm"
+      },
+      "engines": {
+        "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+      }
+    }
+  ]
+}
